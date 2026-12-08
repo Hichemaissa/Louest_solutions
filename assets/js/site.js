@@ -118,4 +118,62 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
     lightbox.addEventListener('click', event => { if (event.target === lightbox) close(); });
     document.addEventListener('keydown', event => { if (event.key === 'Escape' && lightbox.classList.contains('open')) close(); });
   }
+
+  // Portfolio category filters: Packaging, Branding, Publicité
+  const portfolio = document.querySelector('#realisations .wrap');
+  if (portfolio && !portfolio.querySelector('.portfolio-filters')) {
+    const workGrids = Array.from(portfolio.querySelectorAll(':scope > .works'));
+    const categories = [
+      { key:'all', label:'Tous les projets', count:workGrids.reduce((n,grid)=>n+grid.querySelectorAll('.work').length,0) },
+      { key:'packaging', label:'Packaging', heading:'packKicker' },
+      { key:'branding', label:'Branding', heading:'brandKicker' },
+      { key:'publicite', label:'Publicité', heading:'adsKicker' }
+    ];
+    const groups = workGrids.map(grid => {
+      const heading = grid.previousElementSibling;
+      const kicker = heading?.querySelector('.kicker');
+      const key = kicker?.dataset.i18n === 'packKicker' ? 'packaging'
+        : kicker?.dataset.i18n === 'brandKicker' ? 'branding'
+        : kicker?.dataset.i18n === 'adsKicker' ? 'publicite' : 'other';
+      const count = grid.querySelectorAll('.work').length;
+      heading?.classList.add('portfolio-category-group');
+      grid.classList.add('portfolio-category-group');
+      return {key,heading,grid,count};
+    });
+    categories.forEach(category => {
+      if (category.key !== 'all') category.count = groups.find(group=>group.key===category.key)?.count || 0;
+    });
+    const intro = portfolio.querySelector(':scope > .head');
+    const filters = document.createElement('nav');
+    filters.className = 'portfolio-filters';
+    filters.setAttribute('aria-label','Filtrer les réalisations par catégorie');
+    filters.innerHTML = categories.map((category,index) =>
+      '<button class="portfolio-filter" type="button" data-filter="'+category.key+'" aria-pressed="'+(index===0?'true':'false')+'">'+
+      category.label+' <span class="filter-count">'+category.count+'</span></button>'
+    ).join('');
+    const status = document.createElement('p');
+    status.className='portfolio-filter-status';
+    status.setAttribute('aria-live','polite');
+    status.textContent=categories[0].count+' projets présentés';
+    if (intro) { intro.after(filters); filters.after(status); }
+    filters.addEventListener('click',event=>{
+      const button=event.target.closest('button[data-filter]');
+      if(!button) return;
+      const selected=button.dataset.filter;
+      filters.querySelectorAll('.portfolio-filter').forEach(item=>{
+        item.setAttribute('aria-pressed',String(item===button));
+      });
+      groups.forEach(group=>{
+        const visible=selected==='all'||group.key===selected;
+        [group.heading,group.grid].forEach(element=>{
+          if(!element) return;
+          element.classList.toggle('is-filtered-out',!visible);
+          element.classList.toggle('is-filtered-in',visible);
+          element.hidden=!visible;
+        });
+      });
+      const total=selected==='all'?categories[0].count:(groups.find(group=>group.key===selected)?.count||0);
+      status.textContent=total+' '+(total===1?'projet présenté':'projets présentés');
+    });
+  }
 })();
