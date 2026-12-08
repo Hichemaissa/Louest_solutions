@@ -31,3 +31,31 @@ html[dir="rtl"] .faq-item summary:after{right:auto;left:0}
 }
 @media(max-width:380px){.quote-fields{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.faq-item summary:after{transition:none}}
+
+/* Mobile-first refinements */
+@media(max-width:760px){
+ header{z-index:100}
+ .nav{position:relative}
+ #menuBtn{display:grid;place-items:center;width:44px;height:44px;padding:0;font-size:22px;cursor:pointer}
+ #navLinks{z-index:101;max-height:calc(100dvh - 86px);overflow-y:auto}
+ #navLinks a,#navLinks button{min-height:44px}
+ .hero-in{padding:38px 20px 8px}
+ h1{font-size:clamp(32px,8.2vw,38px);line-height:1.16;letter-spacing:-.8px;margin:15px 0}
+ .hero p{font-size:14px;line-height:1.75}
+ .actions{gap:9px;margin-top:22px}
+ .actions .btn,.actions .outline{width:100%;min-height:46px}
+ .hero-visual{width:min(66vw,245px);margin:0 auto 12px}
+ .portfolio-filters{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin;padding:7px;gap:7px}
+ .portfolio-filter{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}
+ .whatsapp-float{bottom:14px;right:12px;max-width:calc(100vw - 24px);padding:10px 13px}
+ .whatsapp-float span{white-space:nowrap}
+ .section{scroll-margin-top:82px}
+}
+@media(max-width:390px){
+ .wrap{width:calc(100% - 26px)}
+ .hero-in{padding-inline:17px}
+ .hero h1{font-size:32px}
+ .whatsapp-float{font-size:11px;gap:7px}
+}
+.whatsapp-float{transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+body.footer-in-view .whatsapp-float{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px)}
