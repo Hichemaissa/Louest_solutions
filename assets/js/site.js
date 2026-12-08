@@ -8,8 +8,8 @@ service1Title:"التغليف والتصميم الهيكلي",service1Text:"ت�
 workKicker:"خبرتنا وأعمالنا",workTitle:"مشاريع نهتم فيها بكل التفاصيل.",workLead:"مساحة لعرض مجموعة مختارة من المشاريع والأفكار الإبداعية والأعمال المنجزة.",packKicker:"التغليف والتصميم الهيكلي",packTitle:"تصميم التغليف وعالم المنتجات.",packLead:"مجموعة من مشاريع التغليف المصممة بعناية من حيث الشكل والتفاصيل وطريقة تقديم المنتج.",brandKicker:"الهوية البصرية والتصميم الجرافيكي",brandTitle:"هويات بصرية ومواد إعلانية.",adsKicker:"المطبوعات والدعاية",adsTitle:"فلايرات وبونرات إعلانية.",adsLead:"تصاميم ترويجية للتعريف بالعلامات التجارية وإبراز المنتجات في الفعاليات ونقاط البيع.",
 methodKicker:"منهجيتنا",methodTitle:"خطوات واضحة من الفكرة إلى النتيجة.",methodLead:"نعمل وفق منهجية بسيطة: نفهم احتياجك، نصمم الحل المناسب، ثم نجهز التسليم بعناية.",
 step1Title:"الاستماع والتخطيط",step1Text:"نحدد أهدافك وقيود المشروع والجمهور المستهدف.",step2Title:"التصميم والمراجعة",step2Text:"نطوّر التصور الأولي ونحسّن التفاصيل بالتعاون معك.",step3Title:"الإنتاج والتسليم",step3Text:"نجهز الملفات والمخرجات المناسبة لاستخدامها النهائي.",
-aboutKicker:"من نحن — L’Ouest Solutions",aboutTitle:"الإبداع في خدمة تطور أعمالك.",aboutText:"ترافق L’Ouest Solutions الشركات ورواد الأعمال في تطوير صورتهم، وتصميم موادهم، وتعزيز حضورهم الرقمي. أولويتنا تقديم حلول عملية ومتناسقة ومنفذة بدقة.",
-contactEyebrow:"مشروعك يبدأ من هنا",contactTitle:"لنتحدث عن فكرتك القادمة.",contactText:"هل لديك مشروع تغليف أو تصميم أو موقع إلكتروني؟ اشرح لنا احتياجك لنحدد أفضل طريقة للعمل.",contactButton:"تواصل معنا ↗",copyright:"© 2026 L’Ouest Solutions. جميع الحقوق محفوظة."
+aboutKicker:"من نحن — L’Ouest Solutions",aboutTitle:"الإبداع في خدمة علامتك التجارية.",aboutText:"ترافق L’Ouest Solutions الشركات ورواد الأعمال في بناء صورة مميزة، وتصميم التغليف والهويات البصرية والمواد الإعلانية. أولويتنا تقديم حلول عملية ومتناسقة ومنفذة بدقة.",
+contactEyebrow:"مشروعك يبدأ من هنا",contactTitle:"لنتحدث عن فكرتك القادمة.",contactText:"هل تحتاج إلى تصميم تغليف أو هوية بصرية أو مواد إعلانية؟ أخبرنا عن فكرتك لنقترح عليك الحل المناسب.",contactButton:"تواصل معنا ↗",copyright:"© 2026 L’Ouest Solutions. جميع الحقوق محفوظة."
 },
 fr:{
 navServices:"Services",navWork:"Réalisations",navMethod:"Notre méthode",navAbout:"À propos",navContact:"Parlons de votre projet",
@@ -19,17 +19,18 @@ service1Title:"Packaging & Conception",service1Text:"Conception structurelle, bo
 workKicker:"Notre savoir-faire",workTitle:"Des projets pensés dans les détails.",workLead:"Un espace dédié à la présentation de projets sélectionnés, de concepts créatifs et de réalisations concrètes.",packKicker:"Packaging & Conception",packTitle:"Conception et univers packaging.",packLead:"Une sélection de projets de packaging conçus avec attention aux formes, aux détails et à la présentation du produit.",brandKicker:"Branding & Design graphique",brandTitle:"Identités visuelles et supports.",adsKicker:"Flyers & Supports publicitaires",adsTitle:"Campagnes imprimées et roll-ups.",adsLead:"Des supports promotionnels conçus pour présenter les marques et valoriser leurs produits lors d’événements et en point de vente.",
 methodKicker:"Notre méthode",methodTitle:"Un processus clair, du brief au résultat.",methodLead:"Chaque projet avance avec une méthode simple : comprendre le besoin, concevoir la bonne réponse, puis préparer une livraison soignée.",
 step1Title:"Écoute & stratégie",step1Text:"Nous clarifions vos objectifs, vos contraintes et votre public.",step2Title:"Conception & validation",step2Text:"Nous développons une proposition et affinons les détails avec vous.",step3Title:"Production & livraison",step3Text:"Nous préparons les livrables adaptés à leur utilisation finale.",
-aboutKicker:"À propos de L’Ouest Solutions",aboutTitle:"La créativité au service de votre développement.",aboutText:"L’Ouest Solutions accompagne les entreprises et les entrepreneurs dans la valorisation de leur image, la conception de leurs supports et le développement de leur présence digitale. Notre priorité : des solutions utiles, cohérentes et réalisées avec précision.",
-contactEyebrow:"Votre projet commence ici",contactTitle:"Parlons de votre prochaine idée.",contactText:"Vous avez un projet de packaging, de design ou de site web ? Présentez-nous votre besoin pour définir la meilleure approche.",contactButton:"Nous contacter ↗",copyright:"© 2026 L’Ouest Solutions. Tous droits réservés."
+aboutKicker:"À propos de L’Ouest Solutions",aboutTitle:"La créativité au service de votre marque.",aboutText:"L’Ouest Solutions accompagne les entreprises et les entrepreneurs dans la valorisation de leur image, la conception de packagings et la création de supports graphiques. Notre priorité : des solutions utiles, cohérentes et réalisées avec précision.",
+contactEyebrow:"Votre projet commence ici",contactTitle:"Parlons de votre prochaine idée.",contactText:"Vous avez un projet de packaging, d’identité visuelle ou de supports graphiques ? Présentez-nous votre besoin pour définir la meilleure approche.",contactButton:"Nous contacter ↗",copyright:"© 2026 L’Ouest Solutions. Tous droits réservés."
 }};
 function setLanguage(lang){
 document.documentElement.lang=lang;
 document.documentElement.dir=lang==="ar"?"rtl":"ltr";
 document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key];});
+const filterLanguageEvent=new CustomEvent("site-language-change",{detail:{lang}});document.dispatchEvent(filterLanguageEvent);
 document.getElementById("langBtn").textContent=lang==="ar"?"Français":"العربية";
 document.getElementById("langBtn").setAttribute("aria-label",lang==="ar"?"Passer au français":"التغيير إلى الفرنسية");
-document.title=lang==="ar"?"L’Ouest Solutions | التصميم · التغليف · الرقمي":"L’Ouest Solutions | Design · Packaging · Digital";
-document.getElementById("metaDescription").content=lang==="ar"?"L’Ouest Solutions — وكالة إبداعية ورقمية: تصميم التغليف والهوية البصرية وتطوير المواقع.":"L’Ouest Solutions — agence créative et digitale : packaging, branding et développement web.";
+document.title=lang==="ar"?"L’Ouest Solutions | التغليف · التصميم الجرافيكي":"L’Ouest Solutions | Packaging · Design graphique";
+document.getElementById("metaDescription").content=lang==="ar"?"L’Ouest Solutions — استوديو إبداعي متخصص في تصميم التغليف والهوية البصرية والمواد الإعلانية.":"L’Ouest Solutions — studio créatif spécialisé en packaging, identité visuelle et design graphique.";
 }
 document.getElementById("langBtn").addEventListener("click",()=>setLanguage(document.documentElement.lang==="fr"?"ar":"fr"));
 setLanguage("ar");
@@ -125,10 +126,10 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
   if (portfolio && !portfolio.querySelector('.portfolio-filters')) {
     const workGrids = Array.from(portfolio.querySelectorAll(':scope > .works'));
     const categories = [
-      { key:'all', label:'Tous les projets', count:workGrids.reduce((n,grid)=>n+grid.querySelectorAll('.work').length,0) },
-      { key:'packaging', label:'Packaging', heading:'packKicker' },
-      { key:'branding', label:'Branding', heading:'brandKicker' },
-      { key:'publicite', label:'Publicité', heading:'adsKicker' }
+      { key:'all', heading:null, count:workGrids.reduce((n,grid)=>n+grid.querySelectorAll('.work').length,0) },
+      { key:'packaging', heading:'packKicker' },
+      { key:'branding', heading:'brandKicker' },
+      { key:'publicite', heading:'adsKicker' }
     ];
     const groups = workGrids.map(grid => {
       const heading = grid.previousElementSibling;
@@ -147,15 +148,17 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
     const intro = portfolio.querySelector(':scope > .head');
     const filters = document.createElement('nav');
     filters.className = 'portfolio-filters';
-    filters.setAttribute('aria-label','Filtrer les réalisations par catégorie');
+    const filterLabels={ar:{all:'كل الأعمال',packaging:'التغليف',branding:'الهوية البصرية',publicite:'الإعلانات',aria:'تصفية الأعمال حسب المجال',shown:'مشروع معروض',shownPlural:'مشاريع معروضة'},fr:{all:'Tous les projets',packaging:'Packaging',branding:'Identité visuelle',publicite:'Publicité',aria:'Filtrer les réalisations par catégorie',shown:'projet présenté',shownPlural:'projets présentés'}};
     filters.innerHTML = categories.map((category,index) =>
-      '<button class="portfolio-filter" type="button" data-filter="'+category.key+'" aria-pressed="'+(index===0?'true':'false')+'">'+
-      category.label+' <span class="filter-count">'+category.count+'</span></button>'
+      '<button class="portfolio-filter" type="button" data-filter="'+category.key+'" aria-pressed="'+(index===0?'true':'false')+'"></button>'
     ).join('');
     const status = document.createElement('p');
     status.className='portfolio-filter-status';
     status.setAttribute('aria-live','polite');
-    status.textContent=categories[0].count+' projets présentés';
+    const updateFilterLanguage=lang=>{const words=filterLabels[lang]||filterLabels.ar;filters.setAttribute('aria-label',words.aria);filters.querySelectorAll('.portfolio-filter').forEach(button=>{const key=button.dataset.filter,category=categories.find(item=>item.key===key);button.innerHTML=words[key]+' <span class="filter-count">'+(key==='all'?categories[0].count:(category.count||0))+'</span>';});status.textContent=categories[0].count+' '+(categories[0].count===1?words.shown:words.shownPlural);const lightbox=document.querySelector('.image-lightbox');if(lightbox){lightbox.setAttribute('aria-label',lang==='ar'?'معاينة العمل':'Aperçu du projet');lightbox.querySelector('button')?.setAttribute('aria-label',lang==='ar'?'إغلاق':'Fermer');}};
+    updateFilterLanguage(document.documentElement.lang==='fr'?'fr':'ar');
+    document.addEventListener('site-language-change',event=>updateFilterLanguage(event.detail.lang));
+    status.textContent=categories[0].count+' '+filterLabels.ar.shownPlural;
     if (intro) { intro.after(filters); filters.after(status); }
     filters.addEventListener('click',event=>{
       const button=event.target.closest('button[data-filter]');
@@ -174,7 +177,7 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
         });
       });
       const total=selected==='all'?categories[0].count:(groups.find(group=>group.key===selected)?.count||0);
-      status.textContent=total+' '+(total===1?'projet présenté':'projets présentés');
+      const words=filterLabels[document.documentElement.lang==='fr'?'fr':'ar'];status.textContent=total+' '+(total===1?words.shown:words.shownPlural);
     });
   }
 })();
