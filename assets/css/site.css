@@ -75,3 +75,55 @@ html[dir="rtl"] .foot{flex-direction:row}
   .hero,.hero::before,.hero::after,.mark{animation:none!important}
   .contact .btn::after{display:none}
 }
+
+
+/* Full-site motion graphics system */
+.motion-stage{position:relative;isolation:isolate;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.78fr);align-items:center}
+.hero-in{max-width:none}
+.hero-visual{position:relative;width:100%;max-width:440px;aspect-ratio:1/1;margin:12px auto;display:grid;place-items:center}
+.hero-visual svg{width:100%;height:100%;overflow:visible}
+.hero-visual .orbit{fill:none;stroke:rgba(126,232,235,.38);stroke-width:1.2;stroke-dasharray:5 9;transform-origin:50% 50%;animation:graphicOrbit 28s linear infinite}
+.hero-visual .orbit.inner{stroke:rgba(255,255,255,.32);stroke-dasharray:2 7;animation-direction:reverse;animation-duration:19s}
+.hero-visual .cube-face{stroke:#b7f4f1;stroke-width:1.5;stroke-linejoin:round}
+.hero-visual .cube-top{fill:#77e4e2}.hero-visual .cube-side{fill:#1768b2}.hero-visual .cube-front{fill:#f3fbff}
+.hero-visual .spark{fill:#8df2ec;transform-box:fill-box;transform-origin:center;animation:sparkPulse 2.8s ease-in-out infinite}
+.hero-visual .float-a{animation:graphicFloat 5s ease-in-out infinite}
+.hero-visual .float-b{animation:graphicFloat 6.5s ease-in-out -2s infinite}
+.hero-visual .draw-line{fill:none;stroke:#77e4e2;stroke-width:2;stroke-linecap:round;stroke-dasharray:120;stroke-dashoffset:120;animation:drawPath 3.8s ease-in-out infinite}
+.services .card{position:relative;overflow:hidden}
+.services .card::after{content:"";position:absolute;width:125px;height:125px;border:1px solid #08b9c51c;border-radius:50%;right:-56px;bottom:-70px;transition:transform .7s ease}
+.services .card:hover::after{transform:scale(1.8)}
+.service-graphic{height:76px;width:100%;display:flex;align-items:center;justify-content:flex-start;gap:8px;margin:8px 0 4px;position:relative}
+.service-graphic svg{width:120px;height:76px;overflow:visible}
+.service-graphic .trace{fill:none;stroke:#1b82b7;stroke-width:2;stroke-linecap:round;stroke-dasharray:5 6;animation:traceFlow 5s linear infinite}
+.service-graphic .piece{transform-box:fill-box;transform-origin:center;animation:pieceFloat 3.8s ease-in-out infinite}
+.service-graphic .piece:nth-child(2){animation-delay:-1s}.service-graphic .piece:nth-child(3){animation-delay:-2s}
+.portfolio .work{transform:translateZ(0)}
+.portfolio .work::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(125deg,transparent 35%,#70e0e333 50%,transparent 65%);transform:translateX(-130%);pointer-events:none}
+.portfolio .work.is-visible::before{animation:portfolioSweep 1.5s .25s ease-out both}
+.portfolio .work img{transform-origin:center;will-change:transform}
+.portfolio .work:hover img{transform:scale(1.055) rotate(-.5deg)}
+.method-visual{position:relative;min-height:160px;margin-top:22px;display:flex;align-items:center;justify-content:center;gap:20px}
+.method-visual .node{width:64px;height:64px;border-radius:18px;border:1px solid #b8dce9;background:linear-gradient(145deg,#fff,#eaf7fb);display:grid;place-items:center;color:#1768b2;font-size:23px;box-shadow:0 8px 24px #102b5010;animation:nodeBob 4s ease-in-out infinite}
+.method-visual .node:nth-child(3){animation-delay:-1.3s}.method-visual .node:nth-child(5){animation-delay:-2.6s}
+.method-visual .connector{height:2px;width:36px;background:linear-gradient(90deg,#08b9c5,#1768b2);position:relative;overflow:hidden}
+.method-visual .connector::after{content:"";position:absolute;inset:0;background:#fff;transform:translateX(-100%);animation:connectorFlow 2.2s ease-in-out infinite}
+.contact{position:relative;overflow:hidden;isolation:isolate}
+.contact::after{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-75px;top:-105px;border:1px solid #70e0e344;border-radius:50%;box-shadow:0 0 0 22px #70e0e410,0 0 0 48px #70e0e408;animation:contactOrbit 13s linear infinite}
+.contact::before{content:"";position:absolute;z-index:-1;width:130px;height:130px;right:10%;bottom:-90px;border-radius:50%;background:#08b9c51c;filter:blur(5px);animation:graphicFloat 6s ease-in-out infinite}
+footer .mark{position:relative;overflow:hidden}
+footer .mark::after{content:"";position:absolute;inset:-30% auto -30% -60%;width:35%;background:#ffffff70;transform:rotate(20deg);animation:logoShine 5s ease-in-out infinite}
+@keyframes graphicOrbit{to{transform:rotate(360deg)}}
+@keyframes graphicFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes sparkPulse{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1.3)}}
+@keyframes drawPath{0%,10%{stroke-dashoffset:120}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-120}}
+@keyframes traceFlow{to{stroke-dashoffset:-44}}
+@keyframes pieceFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(4deg)}}
+@keyframes portfolioSweep{to{transform:translateX(130%)}}
+@keyframes nodeBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes connectorFlow{0%{transform:translateX(-100%)}70%,100%{transform:translateX(100%)}}
+@keyframes contactOrbit{to{transform:rotate(360deg)}}
+@keyframes logoShine{0%,65%,100%{left:-60%}85%{left:140%}}
+@media(max-width:760px){.hero{display:block}.hero-in{padding-bottom:8px}.hero-visual{width:min(75vw,300px);margin:0 auto 20px}.method-visual{gap:9px}.method-visual .node{width:52px;height:52px;border-radius:15px}.method-visual .connector{width:20px}.contact::after{right:-150px}}
+@media(prefers-reduced-motion:reduce){.hero-visual *, .service-graphic *, .method-visual *, .contact::after,.contact::before,footer .mark::after{animation:none!important}.portfolio .work::before{display:none}}
