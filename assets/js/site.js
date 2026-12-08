@@ -56,7 +56,8 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
     revealTargets.forEach((element) => element.classList.add("is-visible"));
   }
 }
-\n
+
+
 
 
 /* Bespoke animated graphic scenes across the full page */
