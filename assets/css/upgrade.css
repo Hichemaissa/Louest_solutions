@@ -128,3 +128,21 @@ html[lang="ar"] .quote-form input,html[lang="ar"] .quote-form textarea,html[lang
 html[lang="ar"] .quote-form input::placeholder,html[lang="ar"] .quote-form textarea::placeholder{text-align:right}
 html[lang="ar"] .faq-item summary,html[lang="ar"] .faq-item p{text-align:right}
 html[lang="ar"] .portfolio-filters{direction:rtl}
+
+
+/* Contact details and three-column service layout */
+.services{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-location{margin-top:14px;color:var(--muted);font-size:14px;font-weight:700}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.contact-email{display:inline-flex;flex-wrap:wrap;align-items:center;gap:9px;color:#fff;text-decoration:none;font-size:13px;font-weight:700}
+.contact-email strong{direction:ltr;unicode-bidi:isolate}
+.footer-main{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;width:100%}
+.footer-details{display:flex;flex-direction:column;gap:9px;color:#dbe8f3;font-size:13px}
+.footer-details a{color:inherit;text-decoration:none}
+.footer-details a:hover{color:#70e0e3}
+.footer-location{font-weight:800}
+.footer-social{display:flex;align-items:center;gap:12px}
+.footer-social a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:13px;font-weight:700}
+.footer-social svg{width:25px;height:25px;display:block}
+.footer-bottom{width:100%;padding-top:18px;border-top:1px solid #ffffff24;color:#c8d7e5;font-size:12px}
+@media(max-width:760px){.services{grid-template-columns:1fr}.footer-main{align-items:flex-start;flex-direction:column;gap:18px}.footer-details{gap:10px}.contact-actions{width:100%}}
