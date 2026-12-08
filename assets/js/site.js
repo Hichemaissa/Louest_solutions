@@ -31,6 +31,9 @@ document.getElementById("langBtn").textContent=lang==="ar"?"Français":"العر
 document.getElementById("langBtn").setAttribute("aria-label",lang==="ar"?"Passer au français":"التغيير إلى الفرنسية");
 document.title=lang==="ar"?"L’Ouest Solutions | التغليف · التصميم الجرافيكي":"L’Ouest Solutions | Packaging · Design graphique";
 document.getElementById("metaDescription").content=lang==="ar"?"L’Ouest Solutions — استوديو إبداعي متخصص في تصميم التغليف والهوية البصرية والمواد الإعلانية.":"L’Ouest Solutions — studio créatif spécialisé en packaging, identité visuelle et design graphique.";
+const ogTitle=document.querySelector('meta[property="og:title"]'),ogDescription=document.querySelector('meta[property="og:description"]');
+if(ogTitle)ogTitle.content=lang==="ar"?"L’Ouest Solutions | التغليف · التصميم الجرافيكي":"L’Ouest Solutions | Packaging · Design graphique";
+if(ogDescription)ogDescription.content=lang==="ar"?"تصميم التغليف والهوية البصرية والمواد الإعلانية للعلامات التجارية.":"Packaging, identité visuelle et supports graphiques pour les marques.";
 }
 document.getElementById("langBtn").addEventListener("click",()=>setLanguage(document.documentElement.lang==="fr"?"ar":"fr"));
 setLanguage("ar");
