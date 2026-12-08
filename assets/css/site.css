@@ -33,3 +33,45 @@ html[dir="rtl"] .foot{flex-direction:row}
 }
 @keyframes heroRise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
 \n
+
+
+/* L'Ouest Solutions — graphic motion accents */
+.hero{position:relative;isolation:isolate}
+.hero-in{position:relative;z-index:2}
+.hero::before,.hero::after{content:"";position:absolute;pointer-events:none;z-index:1}
+.hero::before{
+  width:360px;height:360px;right:-90px;top:50%;transform:translateY(-50%);
+  border:1px solid rgba(112,224,227,.28);border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(112,224,227,.18),rgba(23,104,178,.05) 42%,transparent 68%);
+  box-shadow:0 0 0 28px rgba(112,224,227,.035),0 0 0 58px rgba(112,224,227,.025),inset 0 0 55px rgba(112,224,227,.12);
+}
+.hero::after{
+  width:55%;height:180%;top:-40%;left:-65%;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.08) 49%,rgba(112,224,227,.12) 52%,transparent 66%);
+  transform:skewX(-18deg);
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero::before{animation:orbitFloat 9s ease-in-out infinite}
+  .hero::after{animation:heroSheen 8s ease-in-out 1.2s infinite}
+  .hero{background-size:140% 140%;animation:heroGradient 14s ease-in-out infinite alternate}
+  .mark{animation:markGlow 4s ease-in-out infinite}
+  .ico{transition:transform .4s cubic-bezier(.2,.8,.2,1),background .4s ease}
+  .card:hover .ico{transform:rotate(-8deg) scale(1.12);background:#d9f3f5}
+  .step:hover .num{transform:scale(1.1) rotate(5deg);transition:transform .3s ease}
+  .outline:hover{border-color:#70e0e3;box-shadow:0 0 22px rgba(112,224,227,.16)}
+  .contact .btn{position:relative;overflow:hidden}
+  .contact .btn::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:35%;background:rgba(255,255,255,.35);transform:rotate(20deg);transition:left .65s ease}
+  .contact .btn:hover::after{left:130%}
+}
+@keyframes orbitFloat{0%,100%{translate:0 -50%;scale:1}50%{translate:-14px calc(-50% - 16px);scale:1.035}}
+@keyframes heroSheen{0%,65%,100%{left:-65%;opacity:0}72%{opacity:1}92%{left:125%;opacity:0}}
+@keyframes heroGradient{from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes markGlow{0%,100%{box-shadow:0 0 0 rgba(8,185,197,0)}50%{box-shadow:0 0 22px rgba(8,185,197,.22)}}
+@media(max-width:760px){
+  .hero::before{width:220px;height:220px;right:-100px;top:18%;opacity:.7}
+  .hero::after{width:90%;left:-110%}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero,.hero::before,.hero::after,.mark{animation:none!important}
+  .contact .btn::after{display:none}
+}
