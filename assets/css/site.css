@@ -127,3 +127,12 @@ footer .mark::after{content:"";position:absolute;inset:-30% auto -30% -60%;width
 @keyframes logoShine{0%,65%,100%{left:-60%}85%{left:140%}}
 @media(max-width:760px){.hero{display:block}.hero-in{padding-bottom:8px}.hero-visual{width:min(75vw,300px);margin:0 auto 20px}.method-visual{gap:9px}.method-visual .node{width:52px;height:52px;border-radius:15px}.method-visual .connector{width:20px}.contact::after{right:-150px}}
 @media(prefers-reduced-motion:reduce){.hero-visual *, .service-graphic *, .method-visual *, .contact::after,.contact::before,footer .mark::after{animation:none!important}.portfolio .work::before{display:none}}
+
+/* Brand logo lockup based on the supplied L'Ouest Solutions mark */
+.brand-lockup{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-symbol{width:53px;height:46px;flex:none;overflow:visible}
+.brand-words{display:flex;flex-direction:column;font-size:19px;line-height:.9;font-weight:950;letter-spacing:.5px;color:var(--navy);font-style:italic}
+.brand-words small{font-size:13px;letter-spacing:3px;color:var(--cyan);margin-top:6px;font-weight:900}
+footer .brand-words{color:#fff}
+footer .brand-words small{color:#70e0e3}
+@media(max-width:760px){.brand-symbol{width:47px;height:42px}.brand-words{font-size:16px}.brand-words small{font-size:11px}}
