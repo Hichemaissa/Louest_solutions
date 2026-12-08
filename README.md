@@ -1,41 +1,34 @@
 # L’Ouest Solutions
 
-A modern, motion-led digital studio website starter.
+Source repository for the L’Ouest Solutions website.
 
-## Stack
-- React + TypeScript
-- Vite
-- Motion for React
-- CSS custom properties for the visual system
+## Current architecture
 
-## Getting started
-```bash
-npm install
-npm run dev
-```
+The website is currently a lightweight static HTML page. The primary entry point is `index.html`, which contains:
+- Page structure and content sections
+- Responsive CSS and visual styles
+- French/Arabic language switching and navigation behavior
+- Progressive motion effects and scroll-reveal behavior
 
-## Quality checks
-```bash
-npm run typecheck
-npm run build
-```
+Portfolio media is referenced from `assets/portfolio/`. Keep those paths intact unless the corresponding HTML references are updated at the same time.
 
-## Project structure
-```
-public/                 Static assets
-src/
-  components/           Reusable UI components
-  lib/                  Motion presets and utilities
-  styles/               Global styles and design tokens
-  App.tsx               Application shell
-  main.tsx              Entry point
-```
+## Editing workflow
 
-## Motion principles
-- Use restrained, purposeful transitions.
-- Respect `prefers-reduced-motion`.
-- Prefer opacity and transform animations for smooth rendering.
-- Keep animation timing and easing consistent through shared presets.
+1. Review the existing markup and asset references before changing page structure.
+2. Keep layout responsive across desktop and mobile.
+3. Prefer CSS transforms and opacity for animation performance.
+4. Respect `prefers-reduced-motion` so motion-sensitive visitors are not forced into animation.
+5. Verify French and Arabic content, including RTL layout, after any content or navigation change.
+6. Do not deploy to the production Cloudflare Worker until the target Worker and its current source have been confirmed.
+
+## Motion
+
+The current motion layer is intentionally subtle:
+- Hero content enters with a short staggered rise.
+- Sections and portfolio items reveal as they enter the viewport.
+- Cards and project images use restrained hover feedback.
+- Visitors who prefer reduced motion receive the non-animated experience.
 
 ## Deployment
-This repository is a clean source foundation. It is not connected to or deployed over the currently published Cloudflare Worker. Configure the appropriate build and deployment pipeline only after confirming the live site's source and routing.
+
+The repository is source control; it is not automatically the production deployment. Confirm the Cloudflare Worker and deployment workflow before publishing changes.
