@@ -57,3 +57,37 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
   }
 }
 \n
+
+
+/* Bespoke animated graphic scenes across the full page */
+(function buildMotionGraphics(){
+  const hero=document.querySelector('.hero');
+  if(hero && !hero.querySelector('.hero-visual')){
+    const visual=document.createElement('div');
+    visual.className='hero-visual';
+    visual.setAttribute('aria-hidden','true');
+    visual.innerHTML=`<svg viewBox="0 0 420 420" role="presentation">
+      <circle class="orbit" cx="210" cy="210" r="174"/><circle class="orbit inner" cx="210" cy="210" r="137"/>
+      <g class="float-a"><path class="cube-face cube-top" d="M210 112 291 157 210 203 129 157Z"/><path class="cube-face cube-side" d="M291 157v92l-81 48v-94Z"/><path class="cube-face cube-front" d="M129 157v92l81 48v-94Z"/><path class="draw-line" d="M129 157 210 203 291 157M210 203v94"/></g>
+      <g class="float-b" fill="none" stroke="#9ce9e8" stroke-width="2"><rect x="62" y="116" width="44" height="44" rx="8" transform="rotate(-16 84 138)"/><path d="m300 280 25-14 25 14v29l-25 14-25-14Z"/><circle cx="322" cy="96" r="13"/></g>
+      <circle class="spark" cx="92" cy="245" r="5"/><circle class="spark" cx="324" cy="190" r="4" style="animation-delay:-1s"/><circle class="spark" cx="177" cy="66" r="4" style="animation-delay:-.5s"/>
+      <path class="draw-line" d="M76 286q48 34 93 4M252 350q43-5 76-43" style="animation-delay:-1.7s"/>
+    </svg>`;
+    hero.appendChild(visual);
+  }
+  const graphics=[
+    '<svg viewBox="0 0 120 76" aria-hidden="true"><path class="trace" d="M8 58 34 18 70 58 108 18"/><g class="piece"><path d="M34 18 52 8 88 28 70 38Z" fill="#8ce5e4"/><path d="M34 18v27l36 20V38Z" fill="#1768b2"/><path d="M70 38v27l18-10V28Z" fill="#dff5f8"/></g><circle cx="8" cy="58" r="4" fill="#08b9c5"/><circle cx="108" cy="18" r="4" fill="#08b9c5"/></svg>',
+    '<svg viewBox="0 0 120 76" aria-hidden="true"><path class="trace" d="M10 38h100"/><g class="piece"><circle cx="60" cy="38" r="25" fill="#e7f7f8" stroke="#08aebc" stroke-width="2"/><path d="m48 39 8 8 17-19" fill="none" stroke="#1768b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M14 20h18M88 57h18" stroke="#1768b2" stroke-width="3" stroke-linecap="round"/></svg>',
+    '<svg viewBox="0 0 120 76" aria-hidden="true"><path class="trace" d="M10 60 36 16 82 16 108 60"/><g class="piece"><rect x="31" y="13" width="58" height="40" rx="5" fill="#e9f8fa" stroke="#1768b2" stroke-width="2"/><path d="M38 22h44M38 30h30M38 38h37" stroke="#08b9c5" stroke-width="3" stroke-linecap="round"/><path d="M22 59h76" stroke="#1768b2" stroke-width="3" stroke-linecap="round"/></g></svg>'
+  ];
+  document.querySelectorAll('.services .card').forEach((card,i)=>{
+    if(!card.querySelector('.service-graphic')){const g=document.createElement('div');g.className='service-graphic';g.setAttribute('aria-hidden','true');g.innerHTML=graphics[i%graphics.length];card.querySelector('.ico')?.after(g);}
+  });
+  const method=document.querySelector('#methode .split > div:first-child');
+  if(method && !method.querySelector('.method-visual')){
+    const flow=document.createElement('div');flow.className='method-visual';flow.setAttribute('aria-hidden','true');
+    flow.innerHTML='<div class="node">✎</div><div class="connector"></div><div class="node">◇</div><div class="connector"></div><div class="node">↗</div>';
+    method.appendChild(flow);
+  }
+  document.querySelectorAll('.section, .portfolio, .contact').forEach(section=>section.classList.add('motion-stage'));
+})();
