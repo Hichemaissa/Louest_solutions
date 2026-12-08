@@ -119,3 +119,12 @@ html[dir="rtl"] .whatsapp-contact{direction:rtl}
 .quote-form input,.quote-form select,.quote-form textarea{transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
 .quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{background:#fff}
 @media(max-width:520px){.quote-fields{grid-template-columns:1fr}}
+
+
+/* Arabic-first typography and bidirectional form handling */
+html[lang="ar"] body{font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+html[lang="ar"] .hero-in,html[lang="ar"] .head,html[lang="ar"] .quote-copy,html[lang="ar"] .quote-form,html[lang="ar"] .contact>div{text-align:right}
+html[lang="ar"] .quote-form input,html[lang="ar"] .quote-form textarea,html[lang="ar"] .quote-form select{direction:auto;text-align:start}
+html[lang="ar"] .quote-form input::placeholder,html[lang="ar"] .quote-form textarea::placeholder{text-align:right}
+html[lang="ar"] .faq-item summary,html[lang="ar"] .faq-item p{text-align:right}
+html[lang="ar"] .portfolio-filters{direction:rtl}
