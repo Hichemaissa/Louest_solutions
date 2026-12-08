@@ -90,4 +90,32 @@ if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preferen
     method.appendChild(flow);
   }
   document.querySelectorAll('.section, .portfolio, .contact').forEach(section=>section.classList.add('motion-stage'));
+
+  // Accessible portfolio image lightbox
+  const portfolioImages = document.querySelectorAll('.portfolio .work img');
+  if (portfolioImages.length && !document.querySelector('.image-lightbox')) {
+    const lightbox = document.createElement('div');
+    lightbox.className = 'image-lightbox';
+    lightbox.setAttribute('role','dialog');
+    lightbox.setAttribute('aria-modal','true');
+    lightbox.setAttribute('aria-label','Aperçu du projet');
+    lightbox.innerHTML = '<button type="button" aria-label="Fermer">×</button><img alt=""><div class="lightbox-caption"></div>';
+    document.body.appendChild(lightbox);
+    const preview = lightbox.querySelector('img');
+    const caption = lightbox.querySelector('.lightbox-caption');
+    const close = () => { lightbox.classList.remove('open'); document.body.style.overflow=''; };
+    portfolioImages.forEach(img => {
+      img.addEventListener('click', () => {
+        preview.src = img.currentSrc || img.src;
+        preview.alt = img.alt || '';
+        caption.textContent = img.closest('.work')?.querySelector('span')?.textContent || img.alt || '';
+        lightbox.classList.add('open');
+        document.body.style.overflow='hidden';
+        lightbox.querySelector('button').focus();
+      });
+    });
+    lightbox.querySelector('button').addEventListener('click', close);
+    lightbox.addEventListener('click', event => { if (event.target === lightbox) close(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && lightbox.classList.contains('open')) close(); });
+  }
 })();
