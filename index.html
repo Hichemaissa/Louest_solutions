@@ -23,7 +23,25 @@ html[dir="rtl"] .step{flex-direction:row}
 html[dir="rtl"] .foot{flex-direction:row}
 @media(max-width:760px){.lang-btn{margin-top:10px;width:100%}}
 
-</style>
+
+/* Motion system: subtle, purposeful, and reduced-motion aware */
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready .hero-in { animation: heroRise .85s cubic-bezier(.22,1,.36,1) both; }
+  .motion-ready .hero-in .eyebrow { animation: heroRise .7s .08s both; }
+  .motion-ready .hero-in h1 { animation: heroRise .8s .16s both; }
+  .motion-ready .hero-in p { animation: heroRise .8s .25s both; }
+  .motion-ready .hero-in .actions { animation: heroRise .8s .34s both; }
+  .motion-reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s ease, transform .75s cubic-bezier(.22,1,.36,1); }
+  .motion-reveal.is-visible { opacity: 1; transform: translateY(0); }
+  .card, .work, .step, .contact { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .35s ease; }
+  .card:hover, .work:hover { transform: translateY(-6px); box-shadow: 0 18px 38px #102b5018; }
+  .work img { transition: transform .65s cubic-bezier(.22,1,.36,1); }
+  .work:hover img { transform: scale(1.035); }
+  .btn, .outline, .lang-btn { transition: transform .25s ease, filter .25s ease, background .25s ease; }
+  .btn:hover, .outline:hover { transform: translateY(-2px); }
+}
+@keyframes heroRise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+\n</style>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -96,5 +114,27 @@ document.getElementById("metaDescription").content=lang==="ar"?"L’Ouest Soluti
 document.getElementById("langBtn").addEventListener("click",()=>setLanguage(document.documentElement.lang==="fr"?"ar":"fr"));
 setLanguage("ar");
 
-</script>
+
+/* Progressive reveal animations */
+if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  document.documentElement.classList.add("motion-ready");
+  const revealTargets = document.querySelectorAll(
+    ".section .head, .services .card, .works .work, .split .step, .contact"
+  );
+  revealTargets.forEach((element) => element.classList.add("motion-reveal"));
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    revealTargets.forEach((element) => revealObserver.observe(element));
+  } else {
+    revealTargets.forEach((element) => element.classList.add("is-visible"));
+  }
+}
+\n</script>
 </body></html>
