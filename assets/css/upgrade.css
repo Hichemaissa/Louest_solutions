@@ -111,3 +111,11 @@ html[dir="rtl"] .reviewer-details{align-items:flex-start}
 .whatsapp-contact bdi{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;font-variant-numeric:tabular-nums}
 html[dir="rtl"] .whatsapp-contact{direction:rtl}
 @media(prefers-reduced-motion:reduce){.service-link{transition:none}}
+
+
+/* Clear hierarchy for the graphic-design quote form */
+.quote-form>div{display:grid;gap:8px}
+.quote-form select{min-height:45px;cursor:pointer}
+.quote-form input,.quote-form select,.quote-form textarea{transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{background:#fff}
+@media(max-width:520px){.quote-fields{grid-template-columns:1fr}}
