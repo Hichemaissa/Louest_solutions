@@ -1,0 +1,21 @@
+/* L'Ouest Solutions — interaction and layout refinements */
+:root{scroll-padding-top:100px}
+html{scroll-behavior:smooth}
+#readingProgress{position:fixed;z-index:12000;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#08b9c5,#70e0e3);box-shadow:0 0 12px #08b9c566;pointer-events:none}
+.links a[aria-current="location"]{color:var(--blue);position:relative}
+.links a[aria-current="location"]::after{content:"";position:absolute;left:8px;right:8px;bottom:3px;height:2px;border-radius:2px;background:var(--cyan)}
+.service-action{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#087d91;font-size:12px;font-weight:900}
+.service-action::after{content:"↗";font-size:17px;transition:transform .2s ease}
+.service-action:hover::after{transform:translate(3px,-3px)}
+.service-card-link{border-top:1px solid #edf2f6;margin-top:18px;padding-top:2px}
+#backToTop{position:fixed;z-index:9400;left:22px;bottom:22px;width:44px;height:44px;border:1px solid #d9e8f0;border-radius:50%;background:#fff;color:#102b50;box-shadow:0 8px 24px #102b5020;font-size:20px;font-weight:900;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+#backToTop.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.portfolio-filter-status{font-size:12px;color:var(--muted);margin:8px 2px 20px}
+.portfolio-filter[aria-pressed="true"]{background:var(--navy);color:#fff}
+.portfolio-category-group[hidden]{display:none!important}
+@media(max-width:760px){
+ #backToTop{left:14px;bottom:78px;width:40px;height:40px}
+ .links a[aria-current="location"]::after{display:none}
+ .service-action{margin-top:15px}
+}
+@media(prefers-reduced-motion:reduce){#backToTop,.service-action::after{transition:none}}
