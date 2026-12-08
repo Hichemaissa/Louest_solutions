@@ -90,3 +90,13 @@ html[dir="rtl"] .client-proof-heading{text-align:center}
 html[dir="rtl"] .testimonial-card{text-align:right}
 @media(max-width:900px){.testimonials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.testimonials{padding-top:38px;padding-bottom:42px}.testimonials-grid{grid-template-columns:1fr;gap:12px}.testimonial-card{min-height:0;padding:20px}.testimonial-card blockquote{margin-bottom:18px}}
+
+
+/* Reviewer identity badge — initials, not an invented portrait */
+.testimonial-author{justify-content:flex-start;align-items:center;gap:11px}
+.reviewer-avatar{width:42px;height:42px;min-width:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#e8f8fa,#eaf1fa);border:1px solid #d8e9ef;color:#1768b2;font-size:12px!important;font-weight:900;letter-spacing:.3px;line-height:1}
+.reviewer-details{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+.reviewer-details strong{color:var(--navy);font-size:13px}
+.reviewer-details span{color:var(--muted);font-size:11px}
+html[dir="rtl"] .reviewer-details{align-items:flex-start}
+@media(max-width:560px){.reviewer-avatar{width:40px;height:40px;min-width:40px}}
