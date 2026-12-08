@@ -32,7 +32,8 @@ html[dir="rtl"] .foot{flex-direction:row}
   .btn:hover, .outline:hover { transform: translateY(-2px); }
 }
 @keyframes heroRise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
-\n
+
+
 
 
 /* L'Ouest Solutions — graphic motion accents */
@@ -286,3 +287,7 @@ footer .footer-original-logo{display:block;width:70px;height:70px;max-width:70px
  .whatsapp-contact{white-space:normal;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}}
+
+/* Fail-open visibility: page content must remain visible if an animation observer fails. */
+.motion-reveal{opacity:1;transform:none}
+.motion-reveal.is-visible{opacity:1;transform:translateY(0)}
