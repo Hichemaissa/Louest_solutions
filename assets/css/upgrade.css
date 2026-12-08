@@ -100,3 +100,15 @@ html[dir="rtl"] .testimonial-card{text-align:right}
 .reviewer-details span{color:var(--muted);font-size:11px}
 html[dir="rtl"] .reviewer-details{align-items:flex-start}
 @media(max-width:560px){.reviewer-avatar{width:40px;height:40px;min-width:40px}}
+
+
+/* Clear service cards and isolated left-to-right WhatsApp number */
+@media(min-width:1100px){.services{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1099px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.services .card{display:flex;flex-direction:column;align-items:flex-start;min-height:100%;}
+.services .card p{flex:1}
+.service-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;color:#087d91;font-size:12px;font-weight:800;text-decoration:none;border-bottom:1px solid #b9e6e9;padding-bottom:4px;transition:color .2s ease,border-color .2s ease}
+.service-link:hover{color:#102b50;border-color:#087d91}
+.whatsapp-contact bdi{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;font-variant-numeric:tabular-nums}
+html[dir="rtl"] .whatsapp-contact{direction:rtl}
+@media(prefers-reduced-motion:reduce){.service-link{transition:none}}
