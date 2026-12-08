@@ -39,6 +39,14 @@
  };
  apply();
  new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:["lang"]});
+ const footer=document.querySelector("footer");
+ const whatsapp=document.querySelector(".whatsapp-float");
+ if(footer&&whatsapp&&"IntersectionObserver" in window){
+  const footerObserver=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>document.body.classList.toggle("footer-in-view",entry.isIntersecting));
+  },{threshold:0.08});
+  footerObserver.observe(footer);
+ }
  const form=document.getElementById("quoteForm");
  if(form)form.addEventListener("submit",event=>{
   event.preventDefault();
