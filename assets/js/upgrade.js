@@ -16,9 +16,9 @@
    faq4q:"هل تطورون مواقع متوافقة مع الهاتف؟",faq4a:"نعم، نعمل على تصميم وتطوير مواقع متجاوبة مع الهواتف والأجهزة اللوحية والحواسيب، مع مراعاة سهولة الاستخدام.",
    quoteKicker:"لنبدأ مشروعك",quoteTitle:"اطلب عرض سعر لمشروعك.",quoteLead:"أرسل لنا بعض التفاصيل، وسنفتح محادثة WhatsApp برسالة جاهزة حتى نتمكن من فهم احتياجك.",
    quoteBenefit1:"طلب واضح ومنظم",quoteBenefit2:"لا حاجة لإنشاء حساب",quoteBenefit3:"يمكنك إرفاق الملفات داخل محادثة WhatsApp",
-   nameLabel:"الاسم أو الشركة",serviceLabel:"الخدمة المطلوبة",detailsLabel:"تفاصيل المشروع",quantityLabel:"الكمية (اختياري)",budgetLabel:"الميزانية التقريبية (اختياري)",quoteSubmit:"إرسال الطلب عبر WhatsApp ↗",quoteNote:"لن يتم إرسال بياناتك إلى خادم الموقع؛ سيتم تجهيز رسالة لتفتحها بنفسك في WhatsApp.",
-   namePlaceholder:"اسمك أو اسم الشركة",detailsPlaceholder:"اشرح لنا ما الذي تحتاجه...",quantityPlaceholder:"مثلاً: 500",budgetPlaceholder:"اختياري",
-   services:{Packaging:"تصميم التغليف",Branding:"الهوية البصرية", "Web Development":"تصميم وتطوير المواقع",Autre:"أخرى"},
+   nameLabel:"الاسم أو الشركة",serviceLabel:"نوع التصميم المطلوب",detailsLabel:"تفاصيل المشروع",quantityLabel:"الكمية (اختياري)",dimensionsLabel:"المقاسات أو الصيغة (اختياري)",deadlineLabel:"موعد التسليم (اختياري)",budgetLabel:"الميزانية التقريبية (اختياري)",quoteSubmit:"إرسال الطلب عبر WhatsApp ↗",quoteNote:"لن يتم إرسال بياناتك إلى خادم الموقع؛ سيتم تجهيز رسالة لتفتحها بنفسك في WhatsApp.",
+   namePlaceholder:"اسمك أو اسم الشركة",dimensionsPlaceholder:"مثلاً: A5 أو 20×30 سم",deadlinePlaceholder:"مثلاً: خلال أسبوعين",detailsPlaceholder:"اشرح لنا ما الذي تحتاجه...",quantityPlaceholder:"مثلاً: 500",budgetPlaceholder:"اختياري",
+   services:{Packaging:"تصميم التغليف والعلب",Branding:"الشعار والهوية البصرية","Print Design":"المطبوعات وبطاقات الأعمال","Advertising Design":"الإعلانات والملصقات وRoll-up",Labels:"الملصقات وLabels المنتجات","Other Graphic Design":"تصميم جرافيكي آخر"},
    messageTitle:"طلب عرض سعر — L’Ouest Solutions",name:"الاسم / الشركة",service:"الخدمة",details:"تفاصيل المشروع",quantity:"الكمية",budget:"الميزانية"
   },
   fr:{
@@ -35,17 +35,17 @@
    faq4q:"Développez-vous des sites adaptés aux mobiles ?",faq4a:"Oui. Nous concevons des sites responsives pour mobiles, tablettes et ordinateurs, en accordant une attention particulière à la facilité d’utilisation.",
    quoteKicker:"Donnons vie à votre projet",quoteTitle:"Demandez un devis pour votre projet.",quoteLead:"Envoyez quelques informations. Une conversation WhatsApp s’ouvrira avec un message préparé pour mieux comprendre votre besoin.",
    quoteBenefit1:"Une demande claire et structurée",quoteBenefit2:"Aucun compte à créer",quoteBenefit3:"Vous pourrez joindre vos fichiers dans WhatsApp",
-   nameLabel:"Nom ou entreprise",serviceLabel:"Service souhaité",detailsLabel:"Détails du projet",quantityLabel:"Quantité (facultatif)",budgetLabel:"Budget indicatif (facultatif)",quoteSubmit:"Envoyer la demande sur WhatsApp ↗",quoteNote:"Vos données ne sont pas envoyées à un serveur du site ; un message sera préparé pour être ouvert dans WhatsApp.",
-   namePlaceholder:"Votre nom ou entreprise",detailsPlaceholder:"Décrivez votre besoin...",quantityPlaceholder:"Ex. : 500",budgetPlaceholder:"Facultatif",
-   services:{Packaging:"Conception packaging",Branding:"Identité visuelle","Web Development":"Web design & développement",Autre:"Autre"},
+   nameLabel:"Nom ou entreprise",serviceLabel:"Type de design souhaité",detailsLabel:"Détails du projet",quantityLabel:"Quantité (facultatif)",dimensionsLabel:"Dimensions ou format (facultatif)",deadlineLabel:"Délai souhaité (facultatif)",budgetLabel:"Budget indicatif (facultatif)",quoteSubmit:"Envoyer la demande sur WhatsApp ↗",quoteNote:"Vos données ne sont pas envoyées à un serveur du site ; un message sera préparé pour être ouvert dans WhatsApp.",
+   namePlaceholder:"Votre nom ou entreprise",dimensionsPlaceholder:"Ex. : A5 ou 20×30 cm",deadlinePlaceholder:"Ex. : sous deux semaines",detailsPlaceholder:"Décrivez votre besoin...",quantityPlaceholder:"Ex. : 500",budgetPlaceholder:"Facultatif",
+   services:{Packaging:"Conception packaging et boîtes",Branding:"Logo et identité visuelle","Print Design":"Imprimés et cartes de visite","Advertising Design":"Publicité, affiches et roll-up",Labels:"Étiquettes et stickers produits","Other Graphic Design":"Autre design graphique"},
    messageTitle:"Demande de devis — L’Ouest Solutions",name:"Nom / entreprise",service:"Service",details:"Détails du projet",quantity:"Quantité",budget:"Budget"
   }
  };
  const apply=()=>{
   const lang=root.lang==="fr"?"fr":"ar",t=copy[lang];
   document.querySelectorAll("[data-upgrade]").forEach(el=>{const k=el.dataset.upgrade;if(t[k])el.textContent=t[k];});
-  const name=document.getElementById("quoteName"),details=document.getElementById("quoteDetails"),quantity=document.getElementById("quoteQuantity"),budget=document.getElementById("quoteBudget");
-  if(name)name.placeholder=t.namePlaceholder;if(details)details.placeholder=t.detailsPlaceholder;if(quantity)quantity.placeholder=t.quantityPlaceholder;if(budget)budget.placeholder=t.budgetPlaceholder;
+  const name=document.getElementById("quoteName"),details=document.getElementById("quoteDetails"),quantity=document.getElementById("quoteQuantity"),budget=document.getElementById("quoteBudget"),dimensions=document.getElementById("quoteDimensions"),deadline=document.getElementById("quoteDeadline");
+  if(name)name.placeholder=t.namePlaceholder;if(dimensions)dimensions.placeholder=t.dimensionsPlaceholder;if(deadline)deadline.placeholder=t.deadlinePlaceholder;if(details)details.placeholder=t.detailsPlaceholder;if(quantity)quantity.placeholder=t.quantityPlaceholder;if(budget)budget.placeholder=t.budgetPlaceholder;
   const select=document.getElementById("quoteService");
   if(select){Array.from(select.options).forEach(o=>{o.textContent=t.services[o.value]||o.value;});}
  };
@@ -66,6 +66,8 @@
   const lang=root.lang==="fr"?"fr":"ar",t=copy[lang],data=new FormData(form);
   const lines=[t.messageTitle,"",t.name+": "+data.get("name"),t.service+": "+t.services[data.get("service")],t.details+": "+data.get("details")];
   if(data.get("quantity"))lines.push(t.quantity+": "+data.get("quantity"));
+  if(data.get("dimensions"))lines.push(t.dimensionsLabel+": "+data.get("dimensions"));
+  if(data.get("deadline"))lines.push(t.deadlineLabel+": "+data.get("deadline"));
   if(data.get("budget"))lines.push(t.budget+": "+data.get("budget"));
   window.open("https://wa.me/213795370257?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener,noreferrer");
  });
