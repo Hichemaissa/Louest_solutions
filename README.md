@@ -37,3 +37,8 @@ The website is a lightweight static site. HTML, CSS, and JavaScript are separate
 ## Deployment
 
 This repository is source control; it is not automatically the production deployment. Confirm the correct Cloudflare Worker and deployment workflow before publishing changes. The current production Worker has not been modified by these commits.
+
+
+## Relaunch (December 2026)
+
+The redesigned bilingual graphic design homepage is in `index.html`. Cloudflare Pages publishes the repository root from `main`.
