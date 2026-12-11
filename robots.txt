@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://louestsolutions.com/sitemap.xml
